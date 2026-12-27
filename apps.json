@@ -1,0 +1,31 @@
+{
+  "name": "商脉互联 CRM 专属源",
+  "identifier": "cn.shangmaihulian.crm.ota",
+  "sourceURL": "https://shanfuxiang.github.io/shangmai-crm-ota/apps.json",
+  "iconURL": "https://ota.shangmaihulian.cn/icon.png?v=5.8.7-77",
+  "apps": [
+    {
+      "name": "商脉互联",
+      "bundleIdentifier": "cn.shangmaihulian.crm",
+      "developerName": "商脉互联",
+      "subtitle": "纯原生 SwiftUI 跑店 CRM · Build #77",
+      "localizedDescription": "商脉互联 CRM iOS 纯原生版（正式服 · Build #77 · 2026-12-28 01:07 · 阿里云国内高速直链）\n更新内容：eed7353 feat(ux): v5.8.7 add global pull-to-refresh success & error toast feedback across all core views",
+      "iconURL": "https://ota.shangmaihulian.cn/icon.png?v=5.8.7-77",
+      "tintColor": "0968DA",
+      "size": 5602565,
+      "version": "5.8.7",
+      "versionDate": "2026-12-28T01:07:44+08:00",
+      "versionDescription": "Build #77 · eed7353 feat(ux): v5.8.7 add global pull-to-refresh success & error toast feedback across all core views",
+      "downloadURL": "https://ota.shangmaihulian.cn/ShangmaiCRM-Native-latest.ipa?v=5.8.7-77",
+      "versions": [
+        {
+          "version": "5.8.7",
+          "date": "2026-12-28T01:07:44+08:00",
+          "size": 5602565,
+          "downloadURL": "https://ota.shangmaihulian.cn/ShangmaiCRM-Native-latest.ipa?v=5.8.7-77",
+          "localizedDescription": "Build #77 · eed7353 feat(ux): v5.8.7 add global pull-to-refresh success & error toast feedback across all core views"
+        }
+      ]
+    }
+  ]
+}

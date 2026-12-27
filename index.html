@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>商脉互联 iOS · 全能签专属软件源</title>
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif; background:#f2f4f8; color:#131c2b; padding:24px 16px; }
+    .card { max-width:460px; margin:0 auto; background:#fff; border-radius:20px; padding:22px; box-shadow:0 8px 24px rgba(15,23,42,.08); }
+    .top { display:flex; align-items:center; gap:14px; margin-bottom:16px; }
+    .top img { width:58px; height:58px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,.1); }
+    h1 { margin:0; font-size:19px; }
+    .sub { font-size:13px; color:#64748b; margin-top:4px; }
+    .meta { background:#f3f6fb; border-radius:12px; padding:12px 14px; font-size:13px; line-height:1.75; margin-bottom:16px; word-break:break-all; }
+    .btn { display:block; width:100%; box-sizing:border-box; text-align:center; padding:13px; border-radius:13px; font-size:15px; font-weight:700; text-decoration:none; border:none; cursor:pointer; margin-bottom:10px; }
+    .primary { background:linear-gradient(180deg,#2b73ff,#195df0); color:#fff; }
+    .soft { background:#eaf1ff; color:#195df0; }
+    .url { font-family:ui-monospace,monospace; font-size:12px; color:#0968da; background:#eaf3ff; padding:8px 10px; border-radius:9px; word-break:break-all; margin-bottom:12px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <img src="https://ota.shangmaihulian.cn/icon.png?v=5.8.7-77" alt="商脉互联" />
+      <div>
+        <h1>商脉互联 CRM</h1>
+        <div class="sub">v5.8.7 · Build #77 · 5.34 MB</div>
+      </div>
+    </div>
+    <div class="meta">
+      <div><b>更新时间：</b>2026-12-28 01:07</div>
+      <div><b>下载线路：</b>阿里云国内高速直链</div>
+      <div><b>连接环境：</b>正式服</div>
+      <div><b>最新改动：</b>eed7353 feat(ux): v5.8.7 add global pull-to-refresh success & error toast feedback across all core views</div>
+    </div>
+    <div class="url" id="srcUrl">https://ota.shangmaihulian.cn/apps.json</div>
+    <button class="btn primary" onclick="navigator.clipboard.writeText('https://ota.shangmaihulian.cn/apps.json').then(()=>this.innerText='已复制国内高速软件源，去全能签粘贴添加 ✓')">复制全能签软件源地址（国内高速）</button>
+    <a class="btn soft" href="https://ota.shangmaihulian.cn/ShangmaiCRM-Native-latest.ipa?v=5.8.7-77">直接下载最新 IPA（5.34 MB · 阿里云直链）</a>
+  </div>
+</body>
+</html>
